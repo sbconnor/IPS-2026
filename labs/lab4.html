@@ -68,7 +68,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../assignments/assignments.html" rel="next">
+<link href="../labs/lab5.html" rel="next">
 <link href="../labs/lab3.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -382,6 +382,12 @@ window.Quarto = {
  <span class="menu-text">Lab 4: Sampling distributions</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/lab5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lab 5: Smarties</span></a>
+  </div>
+</li>
       </ul>
 </li>
         <li class="sidebar-item">
@@ -485,7 +491,7 @@ window.Quarto = {
 </section><section id="estimating-the-expectation" class="level2"><h2 class="anchored" data-anchor-id="estimating-the-expectation">Estimating the expectation</h2>
 <p>In this lab we will in particular look at estimating the expectation of the underlying distribution. We of course know that an exponentially distributed random variable <span class="math inline">\(X\)</span> with parameter <span class="math inline">\(\lambda\)</span> has an expectation <span class="math inline">\(\mathbb{E}\left[X\right]=1/\lambda\)</span>. So if we can estimate <span class="math inline">\(\mathbb{E}\left[X\right]\)</span> we can also estimate the parameter <span class="math inline">\(\lambda\)</span>.</p>
 <p>We have seen that the sample mean <span class="math display">\[\bar{X}_{n}=(X_1+\cdots +X_{n})/n\]</span> is going to be a good estimator of the expectation of <span class="math inline">\(X\)</span>. The <strong>law of large numbers</strong> says that this estimator gets better and better as <span class="math inline">\(n\to\infty\)</span>. But for finite sample size <span class="math inline">\(n\)</span> there will be some uncertainty in the estimate of <span class="math inline">\(\mathbb{E}\left[X\right]\)</span>.</p>
-<p>Let us calculate the value <span class="math inline">\(\bar{x}_{100}\)</span> that the sample mean <span class="math inline">\(\bar{X}_{100}\)</span> takes in the realisation of the sample that we simulated above. When I ran <code>mean(x)</code> on my computer I obtained <span class="math inline">\(\bar{x}_{100}=\)</span> 1.1053379. However, you will get a different estimate for <span class="math inline">\(\mathbb{E}\left[X\right]\)</span> because the random number generator will have given you a different set of numbers <span class="math inline">\(x_1,\dots, x_{100}\)</span>. As you know, you will get different random numbers each time you ask R for random numbers, <em>except</em> if you set the <strong>seed</strong> of the random number generator to a specific value right before you ask R for the random numbers. So if we run the code</p>
+<p>Let us calculate the value <span class="math inline">\(\bar{x}_{100}\)</span> that the sample mean <span class="math inline">\(\bar{X}_{100}\)</span> takes in the realisation of the sample that we simulated above. When I ran <code>mean(x)</code> on my computer I obtained <span class="math inline">\(\bar{x}_{100}=\)</span> 0.8754214. However, you will get a different estimate for <span class="math inline">\(\mathbb{E}\left[X\right]\)</span> because the random number generator will have given you a different set of numbers <span class="math inline">\(x_1,\dots, x_{100}\)</span>. As you know, you will get different random numbers each time you ask R for random numbers, <em>except</em> if you set the <strong>seed</strong> of the random number generator to a specific value right before you ask R for the random numbers. So if we run the code</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/Random.html">set.seed</a></span><span class="op">(</span><span class="fl">1</span><span class="op">)</span> </span>
 <span><span class="va">x</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/Exponential.html">rexp</a></span><span class="op">(</span><span class="fl">100</span>, rate <span class="op">=</span> <span class="fl">1</span><span class="op">)</span> </span>
@@ -1297,8 +1303,8 @@ Warning
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../assignments/assignments.html" class="pagination-link" aria-label="Written assignments">
-        <span class="nav-page-text">Written assignments</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../labs/lab5.html" class="pagination-link" aria-label="Lab 5: Smarties">
+        <span class="nav-page-text">Lab 5: Smarties</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
